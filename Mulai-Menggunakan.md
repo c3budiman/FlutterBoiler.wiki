@@ -1,6 +1,4 @@
-Welcome to the FlutterBoiler wiki!
-
-## Mulai menggunakan :
+# Mulai menggunakan :
 
 * clone repo ini, dengan nama projek.
 ex : 
